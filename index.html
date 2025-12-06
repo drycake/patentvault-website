@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patent Vault - Get Your Invention Protected | €210, Same Day, Any Language</title>
+    <meta name="description" content="Protect your invention before you share it. Get official protection for €210, same day, in your own language. Then 12 months to test, present, do market research, and find the right patent lawyer for your European patent.">
+    <meta name="keywords" content="protect invention, patent protection Europe, European patent, inventor protection, protect idea, patent pending, invention protection, protect before sharing">
+    <meta name="author" content="DryCake SA">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://patentvault.eu/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://patentvault.eu/">
+    <meta property="og:title" content="Patent Vault - Get Your Invention Protected">
+    <meta property="og:description" content="Protect your invention for €210, same day, in your own language. Then 12 months to test, present, and find the right patent lawyer.">
+    <meta property="og:image" content="https://patentvault.eu/og-image.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://patentvault.eu/">
+    <meta name="twitter:title" content="Patent Vault - Get Your Invention Protected">
+    <meta name="twitter:description" content="Protect your invention for €210, same day, in your own language. Then 12 months to test, present, and find the right patent lawyer.">
+    
+    <!-- Geo tags -->
+    <meta name="geo.region" content="BE">
+    <meta name="geo.placename" content="Brussels">
+    
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0a1628;
+            --gold: #c9a227;
+            --gold-light: #e8d48a;
+            --cream: #faf8f3;
+            --slate: #334155;
+            --muted: #64748b;
+            --danger: #991b1b;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--cream);
+            color: var(--slate);
+            line-height: 1.7;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        
+        /* Header */
+        header {
+            background: var(--navy);
+            padding: 16px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-family: 'Fraunces', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white;
+        }
+        
+        .logo span {
+            color: var(--gold);
+        }
+        
+        .nav-cta {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 10px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+        
+        .nav-cta:hover {
+            background: var(--gold-light);
+        }
+        
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, var(--navy) 0%, #1a2d4a 100%);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(201, 162, 39, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 750px;
+        }
+        
+        .hero h1 {
+            font-family: 'Fraunces', serif;
+            font-size: clamp(2.2rem, 5vw, 3rem);
+            color: white;
+            line-height: 1.2;
+            margin-bottom: 24px;
+        }
+        
+        .hero h1 span {
+            color: var(--gold);
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 32px;
+            max-width: 600px;
+        }
+        
+        .hero-cta {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            padding: 16px 36px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+        
+        .hero-cta:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+        }
+        
+        /* Warning Section */
+        .warning-section {
+            background: linear-gradient(135deg, var(--danger) 0%, #7f1d1d 100%);
+            padding: 48px 0;
+            color: white;
+        }
+        
+        .warning-content {
+            max-width: 800px;
+        }
+        
+        .warning-content h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.6rem;
+            margin-bottom: 16px;
+        }
+        
+        .warning-content p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            margin-bottom: 12px;
+        }
+        
+        .warning-content strong {
+            color: #fecaca;
+        }
+        
+        /* Section Styles */
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section.white {
+            background: white;
+        }
+        
+        .section.cream {
+            background: var(--cream);
+        }
+        
+        .section-label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+        
+        .section-title {
+            font-family: 'Fraunces', serif;
+            font-size: clamp(1.7rem, 4vw, 2.2rem);
+            color: var(--navy);
+            margin-bottom: 24px;
+            line-height: 1.3;
+        }
+        
+        .section-text {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin-bottom: 20px;
+        }
+        
+        /* Disclosure Examples */
+        .disclosure-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 32px;
+        }
+        
+        .disclosure-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        
+        .section.white .disclosure-item {
+            background: var(--cream);
+        }
+        
+        .disclosure-item .icon {
+            font-size: 1.4rem;
+            flex-shrink: 0;
+        }
+        
+        .disclosure-item p {
+            font-size: 0.95rem;
+            color: var(--slate);
+            margin: 0;
+        }
+        
+        /* Solution Box */
+        .solution-box {
+            background: linear-gradient(135deg, var(--navy) 0%, #1a2d4a 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 16px;
+            margin: 40px 0;
+        }
+        
+        .solution-box h3 {
+            font-family: 'Fraunces', serif;
+            color: var(--gold);
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+        }
+        
+        .solution-box p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            margin-bottom: 16px;
+        }
+        
+        .solution-box p:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Language Feature */
+        .language-box {
+            background: white;
+            border: 3px solid var(--gold);
+            padding: 32px;
+            border-radius: 12px;
+            margin: 32px 0;
+        }
+        
+        .section.white .language-box {
+            background: var(--cream);
+        }
+        
+        .language-box h3 {
+            font-family: 'Fraunces', serif;
+            color: var(--navy);
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+        }
+        
+        .language-box p {
+            font-size: 1.05rem;
+            margin-bottom: 16px;
+        }
+        
+        .language-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .language-tag {
+            background: var(--navy);
+            color: white;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        /* Benefits Grid */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 32px;
+        }
+        
+        .benefit-card {
+            background: white;
+            padding: 28px;
+            border-radius: 12px;
+            border-left: 4px solid var(--gold);
+        }
+        
+        .section.white .benefit-card {
+            background: var(--cream);
+        }
+        
+        .benefit-card h3 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.15rem;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+        
+        .benefit-card p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+        
+        /* Legal Update */
+        .legal-update {
+            background: #f0fdf4;
+            border: 2px solid #86efac;
+            padding: 28px;
+            border-radius: 12px;
+            margin: 32px 0;
+        }
+        
+        .legal-update h3 {
+            font-family: 'Fraunces', serif;
+            color: #166534;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+        
+        .legal-update p {
+            color: #166534;
+            font-size: 1rem;
+        }
+        
+        /* Steps */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px;
+            margin-top: 40px;
+        }
+        
+        .step {
+            background: white;
+            padding: 28px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        
+        .section.white .step {
+            background: var(--cream);
+        }
+        
+        .step-number {
+            width: 44px;
+            height: 44px;
+            background: var(--gold);
+            color: var(--navy);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Fraunces', serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin: 0 auto 14px;
+        }
+        
+        .step h3 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.05rem;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+        
+        .step p {
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+        
+        /* Pricing */
+        .price-card {
+            max-width: 480px;
+            margin: 40px auto 0;
+            background: linear-gradient(135deg, var(--navy) 0%, #1a2d4a 100%);
+            padding: 44px;
+            border-radius: 16px;
+            text-align: center;
+            color: white;
+        }
+        
+        .price {
+            font-family: 'Fraunces', serif;
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--gold);
+        }
+        
+        .price-detail {
+            font-size: 1.1rem;
+            opacity: 0.85;
+            margin-bottom: 8px;
+        }
+        
+        .price-total {
+            font-size: 1.2rem;
+            color: var(--gold-light);
+            margin-bottom: 24px;
+        }
+        
+        .price-features {
+            text-align: left;
+            margin: 24px 0;
+        }
+        
+        .price-features li {
+            list-style: none;
+            padding: 8px 0;
+            padding-left: 28px;
+            position: relative;
+            opacity: 0.9;
+        }
+        
+        .price-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-weight: bold;
+        }
+        
+        .price-cta {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--navy);
+            padding: 16px 44px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-top: 12px;
+            transition: all 0.3s;
+        }
+        
+        .price-cta:hover {
+            background: var(--gold-light);
+        }
+        
+        /* About */
+        .about-content {
+            max-width: 700px;
+        }
+        
+        .about-content p {
+            margin-bottom: 20px;
+        }
+        
+        .credentials {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 24px;
+        }
+        
+        .credential {
+            background: white;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: var(--navy);
+            font-weight: 500;
+        }
+        
+        .section.white .credential {
+            background: var(--cream);
+        }
+        
+        /* Disclaimer */
+        .disclaimer {
+            background: #f1f5f9;
+            padding: 28px;
+            border-radius: 12px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+        
+        .disclaimer h4 {
+            color: var(--navy);
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+        
+        .disclaimer p {
+            margin-bottom: 10px;
+        }
+        
+        .disclaimer p:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--navy);
+            color: white;
+            padding: 44px 0;
+            text-align: center;
+        }
+        
+        footer p {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        
+        .footer-logo {
+            font-family: 'Fraunces', serif;
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+        }
+        
+        .footer-logo span {
+            color: var(--gold);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero { padding: 60px 0; }
+            .section { padding: 60px 0; }
+            .warning-section { padding: 40px 0; }
+            .solution-box, .language-box, .legal-update { padding: 24px; }
+            .price-card { padding: 32px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">Patent<span>Vault</span></div>
+            <a href="#contact" class="nav-cta">Get Started</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Get Your Invention <span>Protected</span></h1>
+            <p class="hero-subtitle">For €210. Same day. In your own language. Then you have 12 months to test it, present it, do market research, and find the right patent lawyer for your European patent.</p>
+            <a href="#contact" class="hero-cta">Get Protected Today →</a>
+        </div>
+    </section>
+
+    <section class="warning-section">
+        <div class="container">
+            <div class="warning-content">
+                <h2>⚠️ You're Stuck Until You're Protected</h2>
+                <p>You have an invention. You want to test it, present it, do market research, talk to investors. <strong>But you can't—not until you're protected.</strong></p>
+                <p>And a European patent costs €5,000+. Finding the right lawyer for your specialty takes time. <strong>Time you don't have if you can't talk to anyone.</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cream">
+        <div class="container">
+            <div class="section-label">The Problem</div>
+            <h2 class="section-title">What You Can't Do Until You're Protected</h2>
+            <p class="section-text">Any of these before you're protected = you lose your European patent rights forever:</p>
+            
+            <div class="disclosure-grid">
+                <div class="disclosure-item">
+                    <div class="icon">🎤</div>
+                    <p>Present at a trade show</p>
+                </div>
+                <div class="disclosure-item">
+                    <div class="icon">💼</div>
+                    <p>Pitch to investors</p>
+                </div>
+                <div class="disclosure-item">
+                    <div class="icon">📧</div>
+                    <p>Email a supplier</p>
+                </div>
+                <div class="disclosure-item">
+                    <div class="icon">📱</div>
+                    <p>Post on LinkedIn</p>
+                </div>
+                <div class="disclosure-item">
+                    <div class="icon">🏭</div>
+                    <p>Ask a factory for a quote</p>
+                </div>
+                <div class="disclosure-item">
+                    <div class="icon">🔬</div>
+                    <p>Do market research</p>
+                </div>
+                <div class="disclosure-item">
+                    <div class="icon">🧪</div>
+                    <p>Test with potential users</p>
+                </div>
+                <div class="disclosure-item">
+                    <div class="icon">⚖️</div>
+                    <p>Ask around for the right patent lawyer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section white">
+        <div class="container">
+            <div class="section-label">The Solution</div>
+            <h2 class="section-title">Get Protected. Then Talk Freely.</h2>
+            
+            <p class="section-text">The date you're protected is the date that counts. Everything published <strong>after</strong> that date cannot be used against you—including your own disclosures.</p>
+            
+            <div class="solution-box">
+                <h3>Official Proof of Your Invention Date</h3>
+                <p>We help you get official, government-stamped proof of your invention date. You can write your description in <strong>any language</strong>. No translation needed.</p>
+                <p>Your protection is recognized by the European Patent Office and over 170 countries thanks to international treaties.</p>
+                <p><strong>Get protected today. Then you have 12 months to file your European patent.</strong></p>
+            </div>
+            
+            <div class="language-box">
+                <h3>🌍 Describe Your Invention in Your Own Language</h3>
+                <p>Write in the language you think in. No translation required.</p>
+                <div class="language-list">
+                    <span class="language-tag">Dutch</span>
+                    <span class="language-tag">French</span>
+                    <span class="language-tag">German</span>
+                    <span class="language-tag">Italian</span>
+                    <span class="language-tag">Spanish</span>
+                    <span class="language-tag">Polish</span>
+                    <span class="language-tag">Portuguese</span>
+                    <span class="language-tag">Any language</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cream">
+        <div class="container">
+            <div class="section-label">After You're Protected</div>
+            <h2 class="section-title">12 Months to Do Everything You Need</h2>
+            <p class="section-text">Once you're protected, you can finally move forward:</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3>🎯 Test Your Invention</h3>
+                    <p>Show it. Get feedback. See if there's real demand before spending thousands on a full patent.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>💰 Talk to Investors</h3>
+                    <p>Pitch freely. You're protected. Nothing they hear can be used against your patent.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🔬 Do Market Research</h3>
+                    <p>Talk to potential customers. Understand your market. Make informed decisions.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>⚖️ Find the Right Lawyer</h3>
+                    <p>Take your time. Ask around. Find a patent lawyer who really knows your specialty—not just the first one you find.</p>
+                </div>
+            </div>
+            
+            <div class="legal-update">
+                <h3>✅ October 2023: The European Patent Office Made This Easier</h3>
+                <p>The EPO changed its rules (decisions G1/22 and G2/22). Before, lawyers warned about paperwork complications with this approach. Now, the EPO accepts it without the old bureaucratic hurdles. The main objection is gone.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section white">
+        <div class="container">
+            <div class="section-label">How It Works</div>
+            <h2 class="section-title">Protected in One Day</h2>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Describe Your Invention</h3>
+                    <p>Write it in your own language. Add drawings. You know your invention better than anyone.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>We Guide You</h3>
+                    <p>Step-by-step help through the process. We check everything before submission.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>You're Protected</h3>
+                    <p>Official confirmation of your invention date. You can now say "Patent Pending."</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>12 Months for Your European Patent</h3>
+                    <p>Time to find the right lawyer, prepare properly, and file your European patent.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cream">
+        <div class="container">
+            <div class="section-label">Investment</div>
+            <h2 class="section-title" style="text-align: center;">Get Protected Today</h2>
+            
+            <div class="price-card">
+                <div class="price">€149</div>
+                <div class="price-detail">+ $65 government fee</div>
+                <div class="price-total">Total: about €210</div>
+                
+                <ul class="price-features">
+                    <li>Personal guidance through the process</li>
+                    <li>Write in your own language</li>
+                    <li>We check everything before submission</li>
+                    <li>Official proof of your invention date</li>
+                    <li>12 months to file your European patent</li>
+                    <li>Recognized by the European Patent Office</li>
+                </ul>
+                
+                <a href="#contact" class="price-cta">Get Started Now →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section white">
+        <div class="container">
+            <div class="section-label">About</div>
+            <h2 class="section-title">Built by Inventors, for Inventors</h2>
+            
+            <div class="about-content">
+                <p>Patent Vault is a service of <strong>DryCake SA</strong>, a Belgian company. We've been through the patent process ourselves—multiple times. We know what it's like to need protection before you can afford a lawyer.</p>
+                
+                <p>We created Patent Vault because European inventors deserve the same early protection that exists elsewhere. Lock your date first. Then take your time to do everything right.</p>
+                
+                <div class="credentials">
+                    <div class="credential">🇧🇪 Belgian Company</div>
+                    <div class="credential">📜 Multiple Granted Patents</div>
+                    <div class="credential">🇪🇺 For European Inventors</div>
+                </div>
+                
+                <div class="disclaimer">
+                    <h4>Important Information</h4>
+                    <p>Patent Vault helps you get official proof of your invention date. We are not patent attorneys and do not provide legal advice.</p>
+                    <p>This protection establishes your invention date—it does not grant patent rights. Within 12 months, you need to file a patent application to pursue a granted patent.</p>
+                    <p>Some European countries require a national filing first. We'll check this with you before you start.</p>
+                    <p>For specific legal questions, consult a qualified patent attorney.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section cream">
+        <div class="container" style="text-align: center;">
+            <div class="section-label">Questions?</div>
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-text" style="margin: 0 auto 32px;">Not sure if this is right for you? Have questions about your situation? Just ask.</p>
+            
+            <div style="background: white; padding: 32px; border-radius: 12px; max-width: 400px; margin: 0 auto;">
+                <p style="font-size: 1.3rem; margin-bottom: 16px;"><strong>📧 patent@patentvault.eu</strong></p>
+                <p style="font-size: 1.3rem; margin-bottom: 0;"><strong>📞 +32 474 82 07 25</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-logo">Patent<span>Vault</span></div>
+            <p>A service of DryCake SA • Belgium</p>
+            <p style="margin-top: 8px;"><a href="mailto:patent@patentvault.eu">patent@patentvault.eu</a> • <a href="tel:+32474820725">+32 474 82 07 25</a></p>
+            <p style="margin-top: 16px; font-size: 0.8rem;">© 2024 DryCake SA. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
